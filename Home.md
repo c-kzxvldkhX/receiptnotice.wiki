@@ -20,7 +20,7 @@
 - 使用需勾选设置并设置echo 服务器地址
 - echo服务器的地址和推送的地址有关联吗？
 可以有也可以没有，这个客户端会利用socket.io来向server发送一个事件名为echo的事件，同时附带设备的deviceid和现在的时间。这要这个server 是socket.io server
-- 该怎样写echo服务器，来知道设备现在在不在线？可以参考getreceipt-server项目的nodejs分支下的app.js，具体来说是这段代码
+- 该怎样写echo服务器，来知道设备现在在不在线？可以参考getreceipt-server项目的nodejs分支下的app.js。例如：
 ```
 var express = require('express');
 var app = express();
