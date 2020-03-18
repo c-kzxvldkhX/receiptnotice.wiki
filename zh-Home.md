@@ -28,7 +28,7 @@
 
 
 #### 推送字段说明
-`如果加密里选md5,就是md5(md5(price + type) + secretkey)，否则就是md5(md5(price + type))`
+`sign字段 如果加密里选md5,就是md5(md5(price + type) + secretkey)，否则就是md5(md5(price + type))`
 
 #### 加密详细说明
 - 现在只支持des加密。
